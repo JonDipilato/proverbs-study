@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /api/today.json
+---
+{"schema":1,"generated":{{ site.time | date_to_xmlschema | jsonify }},"study":{% include study-json.liquid post=site.posts.first %}}

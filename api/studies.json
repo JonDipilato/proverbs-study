@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /api/studies.json
+---
+{"schema":1,"generated":{{ site.time | date_to_xmlschema | jsonify }},"studies":[{% for post in site.posts %}{% include study-json.liquid post=post %}{% unless forloop.last %},{% endunless %}{% endfor %}]}

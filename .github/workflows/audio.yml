@@ -76,7 +76,10 @@ jobs:
               || echo "::warning::could not request a Pages rebuild; the player shows up on the next site build"
           }
 
-          mapfile -t posts < <(python3 scripts/audio.py pending)
+          # Check the scan's exit status: a crashed scan must fail the run, not look like "0 studies need audio".
+          python3 scripts/audio.py pending > "$RUNNER_TEMP/pending.txt" \
+            || { echo "::error::audio.py pending failed; no audio was built"; exit 1; }
+          mapfile -t posts < "$RUNNER_TEMP/pending.txt"
           echo "${#posts[@]} studies need audio"
           mkdir -p out
           done_count=0
