@@ -191,7 +191,7 @@ a.chip:hover { border-color: var(--brass-deep); }
 }
 @media print {
   body { background: #fff; color: #111; }
-  .top, .foot, .share, .share-status, .pager, .recent, .listen { display: none; }
+  .top, .foot, .share, .share-status, .pager, .recent, .listen, .app { display: none; }
   .scripture, .word, .actions li { background: none; border-color: #ccc; }
 }
 .hook-gap { height: var(--s4); }
@@ -230,3 +230,12 @@ a.chip:hover { border-color: var(--brass-deep); }
 .sub-card .share:hover { color: #1A1206; }
 .feed-url { display: block; margin: 0 0 var(--s2); padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--ink); font: 500 13px/1.4 var(--mono); color: var(--chrome); overflow-wrap: anywhere; }
 .sub-cover { display: block; width: 160px; height: 160px; margin: 0 0 var(--s4); border-radius: 18px; border: 1px solid var(--line); }
+
+/* Bible Watchman app band */
+.app { border-top: 1px solid var(--brass-deep); background: linear-gradient(180deg, var(--brass-wash), var(--panel)); padding: var(--s5) 0; }
+.app-row { display: grid; gap: var(--s3); align-items: center; }
+.app-title { margin: 0 0 12px; font: 700 clamp(28px, 6vw, 40px)/1.06 var(--display); letter-spacing: -0.02em; color: #F4F1EA; text-wrap: balance; }
+.app-line { margin: 0; color: var(--chrome-dim); font-size: 16px; max-width: 44ch; text-wrap: pretty; }
+.app-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 var(--s4); border-radius: 999px; color: #1A1206; text-decoration: none; font: 600 17px/1 var(--sans); white-space: nowrap; background: linear-gradient(180deg, var(--brass-soft), var(--brass) 48%, #C8911F); box-shadow: 0 8px 24px rgba(230, 178, 62, 0.22); }
+.app-btn:hover { color: #1A1206; filter: brightness(1.06); }
+@media (min-width: 720px) { .app-row { grid-template-columns: 1fr auto; gap: var(--s5); } }

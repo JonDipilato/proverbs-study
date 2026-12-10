@@ -31,7 +31,7 @@ permalink: /podcast.xml
     {% for p in site.posts %}{% capture k %}{{ p.date | date: "%Y-%m-%d" }}-{{ p.slug }}{% endcapture %}{% assign a = site.data.audio[k] %}{% if a %}
     <item>
       <title>{{ p.reference }} · {{ p.title | xml_escape }}</title>
-      <description>{% if p.hook %}{{ p.hook | strip_html | xml_escape }} {% endif %}{% for v in p.kjv %}“{{ v.text | xml_escape }}” Proverbs {{ v.ref }}. {% endfor %}Read the full study: {{ p.url | absolute_url }}</description>
+      <description>{% if p.hook %}{{ p.hook | strip_html | xml_escape }} {% endif %}{% for v in p.kjv %}“{{ v.text | xml_escape }}” Proverbs {{ v.ref }}. {% endfor %}Read the full study: {{ p.url | absolute_url }} On Android? The Bible Watchman app has the daily Proverbs study, the King James Bible and a prayer lock: https://play.google.com/store/apps/details?id=com.dipilatoautomations.biblewatchman&amp;referrer=utm_source%3Dpodcast%26utm_medium%3Dfeed</description>
       <link>{{ p.url | absolute_url }}</link>
       <guid isPermaLink="false">{{ k }}</guid>
       <pubDate>{{ p.date | date_to_rfc822 }}</pubDate>
