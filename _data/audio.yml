@@ -1,4 +1,8 @@
 # Written by scripts/audio.py from .github/workflows/audio.yml. One entry per narrated study.
+"2026-12-14-proverbs-14-12-13":
+  url: "https://github.com/JonDipilato/proverbs-study/releases/download/audio/2026-12-14-proverbs-14-12-13.mp3"
+  bytes: 2192069
+  seconds: 270
 "2026-12-13-proverbs-13-12-13":
   url: "https://github.com/JonDipilato/proverbs-study/releases/download/audio/2026-12-13-proverbs-13-12-13.mp3"
   bytes: 2331455
